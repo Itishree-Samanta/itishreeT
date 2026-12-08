@@ -1,0 +1,10 @@
+{
+  "name": "synthetic-ai-bom-fixtures",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic AI model inventory for security scanner testing",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "axios": "0.21.0"
+  }
+}

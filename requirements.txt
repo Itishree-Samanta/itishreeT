@@ -1,0 +1,5 @@
+# Intentionally old dependency pins for scanner test coverage; verify advisory mapping.
+torch==1.9.0
+transformers==4.11.3
+numpy==1.21.0
+PyYAML==5.3.1
